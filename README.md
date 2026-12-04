@@ -1,11 +1,9 @@
-Team and repository tags
-========================
+puppet-ovn
+==========
 
-[![Team and repository tags](https://governance.openstack.org/tc/badges/puppet-ovn.svg)](https://governance.openstack.org/tc/reference/tags/index.html)
+![Repository tags](https://governance.openstack.org/tc/badges/puppet-ovn.svg)
 
 <!-- Change things from this point on -->
-
-# OVN
 
 #### Table of Contents
 
